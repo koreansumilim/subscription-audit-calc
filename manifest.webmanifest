@@ -1,0 +1,17 @@
+{
+  "name": "구독다이어트 — 고정 구독료 절약 & 정리 리포트 계산기",
+  "short_name": "구독다이어트",
+  "description": "OTT·음악·클라우드/AI·쇼핑 멤버십·뉴스/생산성·기타 구독을 넣고 월/연 결제·인원 분할·사용 빈도를 체크하면 월·연 합계, 카테고리 비중, 가끔/안 씀 항목 해지 시 절약액(3.5% 복리 비교), 정리 우선순위 TOP 3를 계산해요.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF5EF",
+  "theme_color": "#FFF5EF",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
